@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Final project of the Girls4Tech course: women who shaped computing.">
+  <title>Women in Computing · Girls4Tech</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">&lt;girls4tech/&gt;</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#pioneers">Pioneers</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+    <button id="theme-btn" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <h1>Women in Computing</h1>
+      <p>From the first algorithm to the Moon landing: women have always been part of technology's history.
+        This page is the final project of my <strong>Girls4Tech</strong> studies.</p>
+    </section>
+
+    <section id="pioneers">
+      <h2>Pioneers</h2>
+      <div class="filters">
+        <button class="filter active" data-era="all">All</button>
+        <button class="filter" data-era="1800">1800s</button>
+        <button class="filter" data-era="1900">1900s</button>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section id="quiz">
+      <h2>Quick quiz</h2>
+      <p id="question">Who wrote the first algorithm?</p>
+      <div class="answers">
+        <button data-correct="true">Ada Lovelace</button>
+        <button>Grace Hopper</button>
+        <button>Margaret Hamilton</button>
+      </div>
+      <p id="feedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with HTML, CSS and JavaScript · <a href="https://github.com/pixelsglyph/girls4tech">Source on GitHub</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+:root {
+  --primary: #6c2bd9;
+  --accent: #e91e63;
+  --bg: #ffffff;
+  --surface: #f6f1ff;
+  --text: #2b2b2b;
+}
+
+body.dark {
+  --bg: #16131f;
+  --surface: #241f33;
+  --text: #ececf1;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+a { color: var(--primary); }
+a:hover { color: var(--accent); }
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px;
+  background: var(--surface);
+}
+
+.logo {
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+nav { display: flex; gap: 16px; }
+nav a { text-decoration: none; font-weight: 600; }
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+button:hover,
+button.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Layout */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+section { padding: 48px 0; }
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  margin-bottom: 0;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Cards */
+.filters { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--surface);
+  border-top: 4px solid var(--primary);
+  transition: transform 0.2s;
+}
+
+.card:hover { transform: translateY(-4px); }
+.card h3 { margin: 0; }
+.card .year { color: var(--accent); font-weight: bold; }
+
+/* Quiz */
+.answers { display: flex; gap: 12px; flex-wrap: wrap; }
+.right { background: #2e7d32 !important; border-color: #2e7d32; color: #fff; }
+.wrong { background: #c62828 !important; border-color: #c62828; color: #fff; }
+
+.footer {
+  text-align: center;
+  padding: 24px;
+  background: var(--surface);
+}
+
+@media (max-width: 600px) {
+  .header { flex-wrap: wrap; }
+  nav { order: 3; width: 100%; justify-content: center; }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Exercise · Girls4Tech</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 24px; transition: 0.3s; }
+    body.dark { background: #1e1b2e; color: #eee; }
+    section { margin-bottom: 32px; }
+    button { background: #6c2bd9; color: #fff; border: 0; padding: 8px 16px; border-radius: 6px; cursor: pointer; }
+    input { padding: 8px; }
+    .result { font-weight: bold; }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>JavaScript Exercise</h1>
+  <p>Open DevTools (F12) → Console to see the <code>console.log</code> results too.</p>
+
+  <section>
+    <h2>1. Events: dark mode</h2>
+    <button id="theme-btn">Toggle dark mode</button>
+  </section>
+
+  <section>
+    <h2>2. Functions and conditionals</h2>
+    <label for="age">Your age:</label>
+    <input id="age" type="number" min="0">
+    <button id="age-btn">Check</button>
+    <p id="age-result" class="result"></p>
+  </section>
+
+  <section>
+    <h2>3. Counter</h2>
+    <button id="minus">−</button>
+    <span id="count" class="result">0</span>
+    <button id="plus">+</button>
+  </section>
+
+  <section>
+    <h2>4. Arrays and the DOM: to-do list</h2>
+    <input id="task" type="text" placeholder="New task">
+    <button id="add-task">Add</button>
+    <ul id="tasks"></ul>
+  </section>
+</body>
+</html>

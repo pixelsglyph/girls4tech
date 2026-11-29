@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Girls4Tech HTML exercise">
+  <title>HTML Exercise · Girls4Tech</title>
+</head>
+<body>
+  <header>
+    <h1>HTML Exercise</h1>
+    <nav>
+      <a href="#text">Text</a> |
+      <a href="#lists">Lists</a> |
+      <a href="#table">Table</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="text">
+      <h2>Formatting text</h2>
+      <p>This is a paragraph with <strong>important</strong>, <em>emphasized</em>,
+        <mark>highlighted</mark> and <small>small</small> text.</p>
+      <p>Learn more on <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN</a>.</p>
+    </section>
+
+    <section id="image">
+      <h2>Image</h2>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg"
+             alt="Portrait of Ada Lovelace" title="Ada Lovelace" width="200">
+        <figcaption>Ada Lovelace, the first programmer.</figcaption>
+      </figure>
+    </section>
+
+    <section id="lists">
+      <h2>Lists</h2>
+      <h3>Steps to create a page (ordered)</h3>
+      <ol>
+        <li>Create the HTML structure</li>
+        <li>Style it with CSS</li>
+        <li>Add behavior with JavaScript</li>
+      </ol>
+
+      <h3>Tools I use (unordered)</h3>
+      <ul>
+        <li>VS Code</li>
+        <li>Browser DevTools</li>
+        <li>Git and GitHub</li>
+      </ul>
+
+      <h3>Glossary (definition)</h3>
+      <dl>
+        <dt>Tag</dt>
+        <dd>A keyword between &lt; and &gt; that marks an element.</dd>
+        <dt>Attribute</dt>
+        <dd>Extra information inside the opening tag, like <code>href</code> or <code>alt</code>.</dd>
+      </dl>
+    </section>
+
+    <section id="table">
+      <h2>Table</h2>
+      <table border="1">
+        <thead>
+          <tr><th>Pioneer</th><th>Year</th><th>Contribution</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Ada Lovelace</td><td>1843</td><td>First algorithm</td></tr>
+          <tr><td>Grace Hopper</td><td>1952</td><td>First compiler</td></tr>
+          <tr><td>Margaret Hamilton</td><td>1969</td><td>Apollo software</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3">Women who changed computing</td></tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made during the Girls4Tech course.</p>
+  </footer>
+</body>
+</html>
