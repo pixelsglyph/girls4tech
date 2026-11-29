@@ -1,61 +1,97 @@
-# <h1> EBANX <girls4tech>
+# EBANX Girls4Tech 💻
 
-Girls4Tech was born from a partnership between EBANX and Junior Achievement, in 2018, with two main purposes: sharing knowledge and arousing interest in programming for women. Based on video lessons taught by EBANX developers, with evaluations, support materials and a forum for debates among the students, the online course was offered through an online platform, on demand and is divided into 3 modules.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-Module 1 - Introduction:
+> Coding program for women in tech. Study notes, exercises and a final project built while taking the course.
+
+## About the course
+
+**Girls4Tech** was born in 2018 from a partnership between **EBANX** and **Junior Achievement**, with two main goals: sharing knowledge and sparking women's interest in programming.
+
+The online course is based on video lessons taught by EBANX developers, with evaluations, support materials and a discussion forum for students. It is on demand and divided into 3 modules (Introduction, HTML and CSS). After the course I kept studying on my own and added **JavaScript** and **Git** to this repository.
+
+## Repository structure
+
+```
+girls4tech/
+├── notes/                 # Study notes, one file per topic
+│   ├── 01-introduction.md
+│   ├── 02-html.md
+│   ├── 03-css.md
+│   ├── 04-javascript.md
+│   └── 05-git.md
+├── exercises/             # Small practice exercises
+│   ├── 01-html/           # Semantic page, lists, links, images, tables
+│   ├── 02-css/            # Selectors, box model, flexbox, pseudo-classes, filters
+│   └── 03-javascript/     # Variables, functions, arrays, DOM and events
+└── project/               # Final project: "Women in Computing" page
+```
+
+## What I learned
+
+| Topic | Highlights | Notes |
+|---|---|---|
+| Introduction | Women in computing history, how a web page works | [01-introduction](notes/01-introduction.md) |
+| HTML | Document structure, semantic tags, text formatting, links, images, lists, tables | [02-html](notes/02-html.md) |
+| CSS | Selectors and cascade, box model, typography, flexbox, pseudo-classes, filters, transforms | [03-css](notes/03-css.md) |
+| JavaScript | Variables, types, conditionals, loops, functions, arrays, objects, DOM, events | [04-javascript](notes/04-javascript.md) |
+| Git | init, add, commit, branch, merge, push, pull, good commit messages | [05-git](notes/05-git.md) |
+
+## Course syllabus
+
+<details>
+<summary><strong>Module 1 – Introduction</strong></summary>
 
 - Brief history of women in computing
 - Why learn programming?
-- How a web page works; Short story about HTML and CSS; HTML and CSS concept
+- How a web page works
+- A short history of HTML and CSS
+</details>
 
-Module 2 - HTML: Introduction - Structure:
-- What is HTML? What is a TAG? Initial structure of an HTML file
-= Adding elements:
-= What is TAG HEAD?;
-- Operation of TAG Title;
-- Operation of the TAG META;
-- What is DOCTYPE?;
-- What is TAG BODY?;
-- How to add titles to a page (TAGS H1, H2, H3);
-- How to add paragraphs to a page (TAG P);
-- Formatting TAGS;
-- How to make text bold (TAGS B/STRONG);
-- How to make text in italics (TAGS I/EM);
-- How to make text big and small (TAGS SMALL/BIG);
-- How to make text highlighted (TAG MARK);
-- Example of opening and closing tags (correct and wrong example)
-- Adding links and images:
-- How does the TAG IMG work;
-- Attributes of TAG;
-- Alt, Title, SRC;
--  How does TAG A work?;
--  Attributes: HREF; TARGET
--  Adding Lists:
--  Ordered lists (TAG OL); Unordered Lists (TAG UL)
--  Definition lists (TAG DL)
--  Positioning of elements:
--  Flex; How to add tables (TAG Table); TR; TD; THEAD; TBODY; TFOOT
--  Table attributes:
--  Colspan; Rowspan; Alignment; Border
+<details>
+<summary><strong>Module 2 – HTML</strong></summary>
 
-Module 3 - CSS:
-- What is CSS?; Initial structure of a CSS
-- Selection attributes:
-- Class; ID; Elements; Cascading selection.
-- CSS and HTML:
-- Inline CSS; External CSS;
-- Internal CSS
-- CSS Properties:
-- How to change font type;
-- How to change font size;
-- How to change font weight;
-- How to change line spacing;
-- How to change font color;
-- How to change text alignment
-- CSS Properties in DIVS:
-- What is a DIV?; Width/height; Margin; Padding; Background-color; Border
-- Image manipulation:
-- How to add filters
-- How to Rotate CSS Images in Links:
-- Properties; Link; Visited; Hover; Active;
-- How to change the cursor
+- What is HTML? What is a tag? Initial structure of an HTML file
+- `<!DOCTYPE>`, `<head>`, `<title>`, `<meta>`, `<body>`
+- Headings (`h1`–`h6`) and paragraphs (`p`)
+- Formatting: `b`/`strong`, `i`/`em`, `small`, `mark`
+- Opening and closing tags (correct and wrong examples)
+- Images (`img`: `src`, `alt`, `title`) and links (`a`: `href`, `target`)
+- Lists: ordered (`ol`), unordered (`ul`) and definition (`dl`)
+- Tables: `table`, `thead`, `tbody`, `tfoot`, `tr`, `th`, `td`, `colspan`, `rowspan`
+</details>
+
+<details>
+<summary><strong>Module 3 – CSS</strong></summary>
+
+- What is CSS? Initial structure of a CSS file
+- Selectors: element, class, ID, descendant (cascading)
+- Inline, internal and external CSS
+- Text: font family, size, weight, line height, color, alignment
+- `div` and the box model: width/height, margin, padding, background, border
+- Images: filters and rotation
+- Links: `:link`, `:visited`, `:hover`, `:active` and `cursor`
+- Positioning with Flexbox
+</details>
+
+## How to run
+
+No installation needed. Clone the repository and open any `index.html` in your browser:
+
+```bash
+git clone https://github.com/pixelsglyph/girls4tech.git
+cd girls4tech
+```
+
+Then open `project/index.html` (or any file inside `exercises/`). The VS Code **Live Server** extension is a handy way to see changes live.
+
+## Useful resources
+
+- [MDN Web Docs](https://developer.mozilla.org/) – reference for HTML, CSS and JavaScript
+- [W3C Markup Validator](https://validator.w3.org/) – check your HTML
+- [Flexbox Froggy](https://flexboxfroggy.com/) – learn flexbox by playing
+- [Learn Git Branching](https://learngitbranching.js.org/) – interactive Git practice
+- [javascript.info](https://javascript.info/) – modern JavaScript tutorial
