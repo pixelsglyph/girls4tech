@@ -11,7 +11,7 @@
 
 **Girls4Tech** was born in 2018 from a partnership between **EBANX** and **Junior Achievement**, with two main goals: sharing knowledge and sparking women's interest in programming.
 
-The online course is based on video lessons taught by EBANX developers, with evaluations, support materials and a discussion forum for students. It is on demand and divided into 3 modules (Introduction, HTML and CSS). After the course I kept studying on my own and added **JavaScript** and **Git** to this repository.
+I took the online course in 2019. It is based on video lessons taught by EBANX developers, with evaluations, support materials and a discussion forum for students. It is on demand and divided into 3 modules (Introduction, HTML and CSS). After the course I kept studying on my own and added **JavaScript** and **Git** to this repository.
 
 ## Repository structure
 
